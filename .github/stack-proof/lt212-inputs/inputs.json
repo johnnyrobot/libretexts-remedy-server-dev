@@ -31,8 +31,8 @@
       "sha256": "6b46b10494a538fd4476461069ddc55dbab56e54845f61e89291b110ea693032"
     }
   },
-  "serverNodeLockSHA256": "86c63beacdf9019db77ade11c00441a248e8910a7a018b0d442cd5fd7bddfcf1",
-  "serverUVLockSHA256": "cea641c8ff68b073b70ff69d12efebf855f109d05b4a794a405fabbeb18a5c6c",
+  "serverNodeLockSHA256": "b41f1598ff5ecc57922621d49a8d219e2d60a2400ea016c809a55583c7452624",
+  "serverUVLockSHA256": "caf7a86cc3f81f14f2eab5acb4ebcdf5d0c2f5899a2515a4a1af2a1db208b449",
   "sourceOverlay": {
     "path": "renderer-trust.patch",
     "sha256": "7e198bf9d7b4922c4b5220c8350106bd6bcebab6f37b664e0c1a2001a4a4f809",
