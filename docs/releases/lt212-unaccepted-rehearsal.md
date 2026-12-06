@@ -31,7 +31,7 @@ The patch changes the six paths above only inside that stage. Its expected
 before/after hashes and original functional-proof source are in `inputs.json`.
 
 The repaired Node lock is pinned to SHA256
-`86c63beacdf9019db77ade11c00441a248e8910a7a018b0d442cd5fd7bddfcf1`.
+`b41f1598ff5ecc57922621d49a8d219e2d60a2400ea016c809a55583c7452624`.
 The stage records `CLEAN_LOCKED_AUDITS_REQUIRED`; this is a requirement, not an
 audit result. The candidate must include both source/lock-bound installed audit
 records and actual proof of their success.

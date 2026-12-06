@@ -68,7 +68,7 @@ the original Conductor targets, private TLS and optional history/signing overlay
 artifact verification, exact configuration/credential **file names**, private
 transport, modes, mounts, limits and operator checks. The current staged candidate
 uses Bridge/renderer95a54dd, original36-patch Conductor617187f/index2e1297e9,
-the repaired HTML lock86c63bea and the exact Scanner digest below. Its immutable
+the repaired HTML lockb41f1598 and the exact Scanner digest below. Its immutable
 manifest records the canonical commit plus tested source overlays. Full signed
 implementation and optional review-only rollout share that package; production
 writes remain held. See the [candidate contract](docs/releases/lt212-unaccepted-rehearsal.md)

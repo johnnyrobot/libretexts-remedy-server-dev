@@ -1,6 +1,6 @@
 # Engine admission, deadlines, and recovery
 
-LT-139/LT-144 use **Linux amd64**, Python 3.11+, kernel pidfds and child
+LT-139/LT-144 use **Linux amd64**, Python 3.11.5+ (LT-603), kernel pidfds and child
 subreaper adoption, and a local POSIX SQLite/filesystem store. Run one uvicorn
 process per store. Network filesystems and independently copied active stores
 are unsupported. The runtime must permit `PR_SET_CHILD_SUBREAPER`, `pidfd_open`
